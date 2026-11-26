@@ -7,9 +7,7 @@
 /storage/*.key
 /storage/pail
 /vendor
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 Homestead.json
@@ -20,7 +18,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.nova
-/.vscode
 /.zed
 error_log
 .ftpquota
@@ -30,3 +27,4 @@ tests/old.zip
 src/
 app/Console/Commands/TestHello.php
 .DS_Store
+config.bat
